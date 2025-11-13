@@ -1,0 +1,37 @@
+### Get semua data
+GET http://localhost:3000/siswa
+Content-Type: application/json
+
+
+### Post data baru
+POST http://localhost:3000/siswa
+Content-Type: application/json
+
+{
+  "nama": "Armando",
+  "umur": 16,
+  "kelas": "XI RPL",
+  "alamat": "Jayapura"
+}
+
+
+### Get satu data
+GET http://localhost:3000/siswa/7
+Content-Type: application/json
+
+
+### Update data
+PUT http://localhost:3000/siswa/7
+Content-Type: application/json
+
+{
+  "nama": "Armando",
+  "umur": 17,
+  "kelas": "XII RPL",
+  "alamat": "London"
+}
+
+
+### Delete data
+DELETE http://localhost:3000/siswa/12
+Content-Type: application/json
